@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "INDEX",
+      "title": "インデックス"
+    },
+    {
+      "id": "在宅酸素療法",
+      "title": "在宅酸素療法"
+    },
+    {
+      "id": "褥瘡管理",
+      "title": "褥瘡管理"
+    },
+    {
+      "id": "訪問診療",
+      "title": "訪問診療"
+    }
+  ],
+  "edges": [
+    {
+      "source": "INDEX",
+      "target": "訪問診療"
+    },
+    {
+      "source": "INDEX",
+      "target": "褥瘡管理"
+    },
+    {
+      "source": "INDEX",
+      "target": "在宅酸素療法"
+    },
+    {
+      "source": "在宅酸素療法",
+      "target": "訪問診療"
+    },
+    {
+      "source": "褥瘡管理",
+      "target": "訪問診療"
+    },
+    {
+      "source": "褥瘡管理",
+      "target": "在宅酸素療法"
+    }
+  ]
+}

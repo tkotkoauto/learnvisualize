@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "id": "INDEX",
+      "title": "インデックス",
+      "path": "wiki/INDEX.md",
+      "updated": "2026-05-02"
+    },
+    {
+      "id": "在宅酸素療法",
+      "title": "在宅酸素療法",
+      "path": "wiki/在宅酸素療法.md",
+      "updated": "2026-05-02"
+    },
+    {
+      "id": "褥瘡管理",
+      "title": "褥瘡管理",
+      "path": "wiki/褥瘡管理.md",
+      "updated": "2026-05-02"
+    },
+    {
+      "id": "訪問診療",
+      "title": "訪問診療",
+      "path": "wiki/訪問診療.md",
+      "updated": "2026-05-02"
+    }
+  ]
+}
